@@ -1,6 +1,7 @@
 ---
+name: wireframe-flow
 description: "Use when planning page rhythm and structure before implementation begins."
-user_invocable: true
+user-invocable: true
 ---
 
 # Wireframe Flow

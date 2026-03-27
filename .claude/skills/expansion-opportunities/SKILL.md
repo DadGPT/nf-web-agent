@@ -1,6 +1,7 @@
 ---
+name: expansion-opportunities
 description: "Use when assessing what the site could grow into beyond its initial launch scope."
-user_invocable: true
+user-invocable: true
 ---
 
 # Expansion Opportunities

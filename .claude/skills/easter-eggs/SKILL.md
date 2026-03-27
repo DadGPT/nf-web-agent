@@ -1,6 +1,7 @@
 ---
+name: easter-eggs
 description: "Use when the brand/site may benefit from tasteful delight or hidden interactions."
-user_invocable: true
+user-invocable: true
 ---
 
 # Easter Eggs

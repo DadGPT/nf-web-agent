@@ -1,6 +1,7 @@
 ---
+name: project-intake
 description: "Use when starting a new website project from a rough prompt or partial brief."
-user_invocable: true
+user-invocable: true
 ---
 
 # Project Intake

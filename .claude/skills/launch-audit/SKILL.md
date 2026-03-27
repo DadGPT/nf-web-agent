@@ -1,6 +1,7 @@
 ---
+name: launch-audit
 description: "Use when the site is nearing release to perform a comprehensive prelaunch review."
-user_invocable: true
+user-invocable: true
 ---
 
 # Launch Audit

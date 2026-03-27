@@ -1,6 +1,7 @@
 ---
+name: content-model
 description: "Use when defining structured content, reusable blocks, and CMS/editorial assumptions."
-user_invocable: true
+user-invocable: true
 ---
 
 # Content Model

@@ -1,6 +1,7 @@
 ---
+name: skill-scout
 description: "Use when a capability gap appears and you need to decide whether to reuse, create, or install something."
-user_invocable: true
+user-invocable: true
 ---
 
 # Skill Scout

@@ -1,6 +1,7 @@
 ---
+name: checkpoint-review
 description: "Use when a human checkpoint is needed — at phase gates, decision forks, or when the pilot asks for a status update."
-user_invocable: true
+user-invocable: true
 ---
 
 # Checkpoint Review

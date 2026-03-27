@@ -1,6 +1,7 @@
 ---
+name: visual-grammar
 description: "Use when defining or refining design language, motion, contrast, interaction style, and visual boundaries."
-user_invocable: true
+user-invocable: true
 ---
 
 # Visual Grammar

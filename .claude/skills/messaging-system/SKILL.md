@@ -1,6 +1,7 @@
 ---
+name: messaging-system
 description: "Use when building or revising the messaging architecture, headline strategy, or CTA language."
-user_invocable: true
+user-invocable: true
 ---
 
 # Messaging System

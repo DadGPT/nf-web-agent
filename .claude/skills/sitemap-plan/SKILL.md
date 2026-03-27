@@ -1,6 +1,7 @@
 ---
+name: sitemap-plan
 description: "Use when defining or revising site architecture, page inventory, and navigation structure."
-user_invocable: true
+user-invocable: true
 ---
 
 # Sitemap Plan
